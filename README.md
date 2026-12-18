@@ -6,15 +6,31 @@
 
 但我是纯小白，完全不会用场景编辑器，怎么办？
 
-**[下载 V4 Beta 安装包](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4-beta)**　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
+**[下载轻量版 · 394.54 MiB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4-beta/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载原版 · 965.16 MiB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4-beta/WishScenarioEditor-V4-Setup-x64.exe)**
+
+[版本说明与校验码](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4-beta)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
+
+## 两个版本怎么选？
+
+已安装《断箭》，想用当前游戏里的地图和官方场景，推荐**轻量版**。想装好就开始编辑，或需要沿用 V4 自带的地图和场景，选**原版**。
+
+| 对比项 | 轻量版 | 原版 |
+| --- | --- | --- |
+| 下载大小 | 394.54 MiB，节省约 59% | 965.16 MiB |
+| 地图与官方场景 | 直接读取本机《断箭》，数量随游戏版本变化 | 内置 26 张地图、81 个官方场景 |
+| 首次启动 | 自动查找游戏目录，一次性生成全部地图 | 直接使用内置地图 |
+| 游戏更新后 | 下次启动时检查游戏资料，发现变化后刷新 | 继续使用随包提供的资料 |
+| MCP 接口版本 | 0.13.0 | 0.12.0 |
+
+两版都支持 Windows x64 离线安装，均随包提供 WebView2 离线安装程序。轻量版启动时需要能访问本机《断箭》的游戏文件。
 
 ## 安装与更新
 
-1. 在 Windows x64 上安装《断箭》，从上方下载页的 **Assets** 里下载 `.exe` 安装包。
-2. 双击安装包，选择安装位置，点击「安装并启动」。下次直接双击桌面上的「许愿场景编辑器」。
-3. 更新时先保存项目并关闭编辑器。选择原目录可沿用项目和设置，换目录会复制数据，并在原位置保留备份。勾选的旧版本会在更新完成后清理。
+1. **安装。** 从上方任选一个安装包，双击 `.exe`，选择安装位置，点击「安装并启动」。以后双击桌面上的「许愿场景编辑器」即可打开。
+2. **轻量版首次启动。** 编辑器会自动查找 Steam 里的《断箭》。若出现目录选择窗口，请选择 `broken_arrow` 或其中的 `BrokenArrow_Data` 文件夹。地图生成进度会显示在窗口中。
+3. **更新或从原版切换到轻量版。** 保存项目并关闭编辑器，运行新安装包。选择原目录即可沿用项目和设置。换目录时，安装器会复制数据，并在原位置保留备份。需要保留旧版程序时，取消勾选对应的清理项。
 
-V4 Beta 内含 26 张地图、81 个官方任务和 209 种原生节点。项目、设置和备份保存在安装目录下的 `data` 文件夹。
+项目、设置和备份保存在安装目录下的 `data` 文件夹。轻量版将地图和索引保存在 `data/game-cache`，后续启动直接复用。测试机从游戏构建 `27387233` 读取了 90 个官方场景，首次生成 30 张地图和资料索引约用 80 秒，缓存约占 34 MiB。实际用时取决于电脑配置和游戏版本。
 
 ## 第一次许愿
 
