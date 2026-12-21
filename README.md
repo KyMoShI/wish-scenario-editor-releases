@@ -1,14 +1,14 @@
 # 更适合编程宝宝的许愿式断箭场景编辑器
 
-**许愿场景编辑器** · 《断箭》社区场景创作工具 · V4 Beta 3 · Windows x64
+**许愿场景编辑器** · 《断箭》社区场景创作工具 · V4 Beta 3.1 · Windows x64
 
 > “我要67辆 T14 大战78辆 V3”
 
 但我是纯小白，完全不会用场景编辑器，怎么办？
 
-**[下载精简版 · 393.9 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载完整版 · 964.8 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3/WishScenarioEditor-V4-Setup-x64.exe)**
+**[下载精简版 · 393.9 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3.1/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载完整版 · 964.8 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3.1/WishScenarioEditor-V4-Setup-x64.exe)**
 
-[版本说明](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4.0.0-beta.3)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
+[版本说明](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4.0.0-beta.3.1)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
 
 ## 两个版本怎么选？
 
