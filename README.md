@@ -1,38 +1,38 @@
 # 更适合编程宝宝的许愿式断箭场景编辑器
 
-**许愿场景编辑器** · 《断箭》社区场景创作工具 · V4 Beta · Windows x64
+**许愿场景编辑器** · 《断箭》社区场景创作工具 · V4 Beta 3 · Windows x64
 
 > “我要67辆 T14 大战78辆 V3”
 
 但我是纯小白，完全不会用场景编辑器，怎么办？
 
-**[下载轻量版 · 391.93 MiB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4-beta/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载原版 · 965.16 MiB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4-beta/WishScenarioEditor-V4-Setup-x64.exe)**
+**[下载精简版 · 393.9 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载完整版 · 964.8 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3/WishScenarioEditor-V4-Setup-x64.exe)**
 
-[版本说明与校验码](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4-beta)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
+[版本说明](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4.0.0-beta.3)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
 
 ## 两个版本怎么选？
 
-已安装《断箭》，想用当前游戏里的地图和官方场景，推荐**轻量版**。想装好就开始编辑，或需要沿用 V4 自带的地图和场景，选**原版**。
+已安装《断箭》，想用当前游戏里的地图和官方场景，推荐**精简版**。想装好就开始编辑，或需要沿用 V4 自带的地图和场景，选**完整版**。
 
-| 对比项 | 轻量版（最新版） | 原版(强烈不建议) |
+| 对比项 | 精简版（最新版） | 完整版(强烈不建议) |
 | --- | --- | --- |
-| 下载大小 | 391.93 MiB，节省约 59% | 965.16 MiB |
+| 下载大小 | 393.9 MB，节省约 59% | 964.8 MB |
 | 地图与官方场景 | 直接读取本机《断箭》，数量随游戏版本变化 | 内置 26 张地图、81 个官方场景 |
 | 首次启动 | 自动查找游戏目录，一次性生成全部地图 | 直接使用内置地图 |
 | 游戏更新后 | 下次启动时检查游戏资料，发现变化后刷新 | 继续使用随包提供的资料 |
 | MCP 接口版本 | 0.13.0 | 0.12.0 |
 
-两版都支持 Windows x64 离线安装，均随包提供 WebView2 离线安装程序。轻量版启动时需要能访问本机《断箭》的游戏文件。
+两版都支持 Windows x64 离线安装，均随包提供 WebView2 离线安装程序。精简版启动时需要能访问本机《断箭》的游戏文件。
 
 ## 安装与更新
 
-**轻量版 Beta 2 已修复更新入口。** 打开已有项目后，也可在左下角点击「检查更新」。如果旧版里找不到该按钮，请下载本次轻量版安装包，按第 3 步升级。
+更新时请从本页顶部下载对应版本的安装包。
 
 1. **安装。** 从上方任选一个安装包，双击 `.exe`，选择安装位置，点击「安装并启动」。以后双击桌面上的「许愿场景编辑器」即可打开。
-2. **轻量版首次启动。** 编辑器会自动查找 Steam 里的《断箭》。若出现目录选择窗口，请选择 `broken_arrow` 或其中的 `BrokenArrow_Data` 文件夹。地图生成进度会显示在窗口中。
-3. **更新或从原版切换到轻量版。** 保存项目并关闭编辑器，运行新安装包。选择原目录即可沿用项目和设置。换目录时，安装器会复制数据，并在原位置保留备份。需要保留旧版程序时，取消勾选对应的清理项。
+2. **精简版首次启动。** 编辑器会自动查找 Steam 里的《断箭》。若出现目录选择窗口，请选择 `broken_arrow` 或其中的 `BrokenArrow_Data` 文件夹。地图生成进度会显示在窗口中。
+3. **更新或从完整版切换到精简版。** 保存项目并关闭编辑器，运行新安装包。选择原目录即可沿用项目和设置。换目录时，安装器会复制数据，并在原位置保留备份。需要保留旧版程序时，取消勾选对应的清理项。
 
-项目、设置和备份保存在安装目录下的 `data` 文件夹。轻量版将地图和索引保存在 `data/game-cache`，后续启动直接复用。测试机从游戏构建 `27387233` 读取了 90 个官方场景，首次生成 30 张地图和资料索引约用 80 秒，缓存约占 34 MiB。实际用时取决于电脑配置和游戏版本。
+项目、设置和备份保存在安装目录下的 `data` 文件夹。精简版将地图和索引保存在 `data/game-cache`，后续启动直接复用。测试机从游戏构建 `27387233` 读取了 90 个官方场景，首次生成 30 张地图和资料索引约用 80 秒，缓存约占 34 MiB。实际用时取决于电脑配置和游戏版本。
 
 ## 第一次许愿
 
