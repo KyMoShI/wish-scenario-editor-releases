@@ -1,14 +1,14 @@
 # 更适合编程宝宝的许愿式断箭场景编辑器
 
-**许愿场景编辑器** · 《断箭》社区场景创作工具 · V4 Beta 3.1 · Windows x64
+**许愿场景编辑器** · 《断箭》社区场景创作工具 · V4 Beta 3.2 · Windows x64
 
 > “我要67辆 T14 大战78辆 V3”
 
 但我是纯小白，完全不会用场景编辑器，怎么办？
 
-**[下载精简版 · 393.9 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3.1/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载完整版 · 964.8 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.3.1/WishScenarioEditor-V4-Setup-x64.exe)**
+**[下载精简版 · 393.9 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.5/WishScenarioEditor-V4-Setup-x64-Lite.exe)**　·　**[下载完整版 · 965.1 MB](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/download/v4.0.0-beta.5/WishScenarioEditor-V4-Setup-x64.exe)**
 
-[版本说明](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4.0.0-beta.3.1)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
+[版本说明](https://github.com/KyMoShI/wish-scenario-editor-releases/releases/tag/v4.0.0-beta.5)　·　[安装与更新](#安装与更新)　·　[问题反馈](https://github.com/KyMoShI/wish-scenario-editor-releases/issues/new)
 
 ## 两个版本怎么选？
 
@@ -16,7 +16,7 @@
 
 | 对比项 | 精简版 | 完整版 |
 | --- | --- | --- |
-| 下载大小 | 393.9 MB，节省约 59% | 964.8 MB |
+| 下载大小 | 393.9 MB，节省约 59% | 965.1 MB |
 | 地图与官方场景 | 直接读取本机《断箭》，数量随游戏版本变化 | 内置 26 张地图、81 个官方场景 |
 | 首次启动 | 自动查找游戏目录，一次性生成全部地图 | 直接使用内置地图 |
 | 游戏更新后 | 下次启动时检查游戏资料，发现变化后刷新 | 继续使用随包提供的资料 |
